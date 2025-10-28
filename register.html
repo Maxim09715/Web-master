@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Регистрация | Ван Гог</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html">Ван Гог</a>
+      </div>
+      <nav>
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/home.html"
+          >Главная</a
+        >
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/biography.html"
+          >Биография</a
+        >
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/gallery.html"
+          >Галерея</a
+        >
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/heritage.html
+          "
+          >Наследие</a
+        >
+      </nav>
+      <div class="auth">
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/login.html"
+        >
+          <button>Войти</button>
+        </a>
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/register.html"
+        >
+          <button>Регистрация</button>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <div class="auth-container">
+        <div class="auth-card">
+          <div class="auth-header">
+            <h1>Создать аккаунт</h1>
+            <p>Присоединяйтесь к сообществу ценителей искусства Ван Гога</p>
+          </div>
+
+          <form class="auth-form" id="registerForm">
+            <div class="form-group">
+              <label for="fullName">Полное имя</label>
+              <input type="text" id="fullName" name="fullName" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Электронная почта</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Пароль</label>
+              <input type="password" id="password" name="password" required />
+              <div class="password-strength">
+                <div class="strength-bar"></div>
+                <span class="strength-text">Сложность пароля: слабый</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="confirmPassword">Подтвердите пароль</label>
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                required
+              />
+            </div>
+
+            <div class="form-group checkbox-group">
+              <input
+                type="checkbox"
+                id="agreeTerms"
+                name="agreeTerms"
+                required
+              />
+              <label for="agreeTerms"
+                >Я согласен с <a href="#">условиями использования</a> и
+                <a href="#">политикой конфиденциальности</a></label
+              >
+            </div>
+
+            <button type="submit" class="auth-button">
+              Зарегистрироваться
+            </button>
+          </form>
+
+          <div class="auth-divider">
+            <span>или</span>
+          </div>
+
+          <div class="social-auth">
+            <button class="social-button google">
+              <span class="social-icon">🔍</span>
+              Продолжить с Google
+            </button>
+            <button class="social-button facebook">
+              <span class="social-icon">f</span>
+              Продолжить с Facebook
+            </button>
+          </div>
+
+          <div class="auth-footer">
+            <p>Уже есть аккаунт? <a href="login.html">Войдите здесь</a></p>
+          </div>
+        </div>
+
+        <div class="auth-decoration">
+          <div class="decoration-text">
+            <h2>Откройте для себя мир Ван Гога</h2>
+            <p>
+              Присоединяйтесь к нашему сообществу и получите доступ к
+              эксклюзивным материалам, статьям и коллекциям произведений
+              искусства.
+            </p>
+            <ul>
+              <li>Эксклюзивные статьи и исследования</li>
+              <li>Доступ к полной галерее в высоком разрешении</li>
+              <li>Уведомления о новых выставках и событиях</li>
+              <li>Возможность сохранять любимые работы</li>
+            </ul>
+          </div>
+          <div class="decoration-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/800px-Vincent_Willem_van_Gogh_127.jpg"
+              alt="Подсолнухи Ван Гога"
+            />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>2025 | Искусство Ван Гога. Все права защищены.</p>
+    </footer>
+
+    <script>
+      document
+        .getElementById("registerForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const password = document.getElementById("password").value;
+          const confirmPassword =
+            document.getElementById("confirmPassword").value;
+
+          if (password !== confirmPassword) {
+            alert("Пароли не совпадают!");
+            return;
+          }
+
+          // В реальном приложении здесь была бы отправка данных на сервер
+          alert("Регистрация успешно завершена!");
+          window.location.href = "index.html";
+        });
+
+      // Проверка сложности пароля
+      document
+        .getElementById("password")
+        .addEventListener("input", function () {
+          const password = this.value;
+          const strengthBar = document.querySelector(".strength-bar");
+          const strengthText = document.querySelector(".strength-text");
+
+          let strength = 0;
+          if (password.length >= 8) strength++;
+          if (/[A-Z]/.test(password)) strength++;
+          if (/[0-9]/.test(password)) strength++;
+          if (/[^A-Za-z0-9]/.test(password)) strength++;
+
+          const strengthLevels = ["слабый", "средний", "хороший", "сильный"];
+          const strengthColors = ["#ff4757", "#ffa502", "#2ed573", "#1e90ff"];
+
+          strengthBar.style.width = `${strength * 25}%`;
+          strengthBar.style.backgroundColor = strengthColors[strength];
+          strengthText.textContent = `Сложность пароля: ${strengthLevels[strength]}`;
+        });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерея Ван Гога</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html">Ван Гог</a>
+      </div>
+      <nav>
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/home.html"
+          >Главная</a
+        >
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/biography.html"
+          >Биография</a
+        >
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/gallery.html"
+          >Галерея</a
+        >
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/heritage.html#"
+          >Наследие</a
+        >
+      </nav>
+      <div class="auth">
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/login.html"
+        >
+          <button>Войти</button>
+        </a>
+        <a
+          href="file://teacher/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4%202025-2026/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B5%202%20%D0%B3%D0%BE%D0%B4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%BA%D0%BE%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC/Web%20master/register.html"
+        >
+          <button>Регистрация</button>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <div class="page-header">
+        <h1>Галерея работ Ван Гога</h1>
+        <p>Коллекция самых известных произведений гениального художника</p>
+      </div>
+
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">Все работы</button>
+        <button class="filter-btn" data-filter="portrait">Портреты</button>
+        <button class="filter-btn" data-filter="landscape">Пейзажи</button>
+        <button class="filter-btn" data-filter="still-life">Натюрморты</button>
+        <button class="filter-btn" data-filter="self-portrait">
+          Автопортреты
+        </button>
+      </div>
+
+      <div class="gallery-container">
+        <div class="artwork-card" data-category="self-portrait">
+          <div class="artwork-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg/800px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg"
+              alt="Автопортрет"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Автопортрет</h3>
+            <p class="artwork-year">1889</p>
+            <p class="artwork-description">
+              Один из многочисленных автопортретов Ван Гога, написанный в
+              лечебнице Сен-Реми.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="landscape">
+          <div class="artwork-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/800px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+              alt="Звездная ночь"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Звездная ночь</h3>
+            <p class="artwork-year">1889</p>
+            <p class="artwork-description">
+              Знаменитая картина, изображающая ночной вид из окна комнаты
+              художника в лечебнице Сен-Реми.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="still-life">
+          <div class="artwork-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/800px-Vincent_Willem_van_Gogh_127.jpg"
+              alt="Подсолнухи"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Подсолнухи</h3>
+            <p class="artwork-year">1888</p>
+            <p class="artwork-description">
+              Серия натюрмортов, изображающих подсолнухи в вазе. Одна из самых
+              узнаваемых работ художника.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="portrait">
+          <div class="artwork-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Vincent_van_Gogh_-_Portret_van_de_postbode_Joseph_Roulin.jpg"
+              alt="Портрет почтальона Рулена"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Портрет почтальона Рулена</h3>
+            <p class="artwork-year">1888</p>
+            <p class="artwork-description">
+              Портрет Жозефа Рулена, близкого друга Ван Гога в Арле.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="landscape">
+          <div class="artwork-image">
+            <img
+              src="https://impressionism.su/gogh/picture/Cafe%20Terrace%20at%20Night.jpg"
+              alt="Ночная терраса кафе"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Ночная терраса кафе</h3>
+            <p class="artwork-year">1888</p>
+            <p class="artwork-description">
+              Одна из первых картин, где Ван Гог изобразил ночное небо без
+              использования черного цвета.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="self-portrait">
+          <div class="artwork-image">
+            <img
+              src="https://cdn.gallerix.asia/sr/_EX/280359500/1554473246.jpg"
+              alt="Автопортрет в серой фетровой шляпе"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Автопортрет в серой фетровой шляпе</h3>
+            <p class="artwork-year">1887</p>
+            <p class="artwork-description">
+              Автопортрет, написанный во время пребывания Ван Гога в Париже.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="landscape">
+          <div class="artwork-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Vincent_van_Gogh_%281853-1890%29_-_Wheat_Field_with_Crows_%281890%29.jpg"
+              alt="Пшеничное поле с воронами"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Пшеничное поле с воронами</h3>
+            <p class="artwork-year">1890</p>
+            <p class="artwork-description">
+              Одна из последних работ Ван Гога, написанная незадолго до его
+              смерти.
+            </p>
+          </div>
+        </div>
+
+        <div class="artwork-card" data-category="portrait">
+          <div class="artwork-image">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Van-willem-vincent-gogh-die-kartoffelesser-03850.jpg"
+              alt="Едоки картофеля"
+            />
+            <div class="artwork-overlay">
+              <button class="view-details">Подробнее</button>
+            </div>
+          </div>
+          <div class="artwork-info">
+            <h3>Едоки картофеля</h3>
+            <p class="artwork-year">1885</p>
+            <p class="artwork-description">
+              Одна из ранних значительных работ Ван Гога, изображающая
+              крестьянскую семью за ужином.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-stats">
+        <div class="stat-card">
+          <div class="stat-number">860</div>
+          <div class="stat-label">Картин маслом</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">1,300</div>
+          <div class="stat-label">Акварелей и рисунков</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">10</div>
+          <div class="stat-label">Лет творчества</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">37</div>
+          <div class="stat-label">Автопортретов</div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>2025 | Искусство Ван Гога. Все права защищены.</p>
+    </footer>
+
+    <script>
+      // Фильтрация галереи
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const artworkCards = document.querySelectorAll(".artwork-card");
+
+        filterButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            // Убираем активный класс у всех кнопок
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+            // Добавляем активный класс текущей кнопке
+            this.classList.add("active");
+
+            const filterValue = this.getAttribute("data-filter");
+
+            // Показываем/скрываем карточки в зависимости от фильтра
+            artworkCards.forEach((card) => {
+              if (
+                filterValue === "all" ||
+                card.getAttribute("data-category") === filterValue
+              ) {
+                card.style.display = "block";
+              } else {
+                card.style.display = "none";
+              }
+            });
+          });
+        });
+
+        // Анимация появления карточек при загрузке
+        artworkCards.forEach((card, index) => {
+          card.style.opacity = "0";
+          card.style.transform = "translateY(20px)";
+
+          setTimeout(() => {
+            card.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+            card.style.opacity = "1";
+            card.style.transform = "translateY(0)";
+          }, index * 100);
+        });
+      });
+    </script>
+  </body>
+</html>

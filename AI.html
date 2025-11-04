@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachable Machine | Распознавание изображений</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <header class="glass-card">
+            <h1>Распознавание изображений</h1>
+            <p>С помощью Teachable Machine и TensorFlow.js</p>
+        </header>
+
+        <main class="content">
+            <div class="controls-section glass-card">
+                <button id="start-btn" class="glass-button">
+                    <span>Запустить камеру</span>
+                    <div class="button-loader"></div>
+                </button>
+                <div class="status" id="status">Готов к работе</div>
+            </div>
+
+            <div class="webcam-section">
+                <div class="webcam-container glass-card" id="webcam-container">
+                    <div class="placeholder" id="webcam-placeholder">
+                        <div class="placeholder-icon">📷</div>
+                        <p>Камера не активирована</p>
+                    </div>
+                </div>
+
+                <div class="predictions-container glass-card">
+                    <h3>Результаты распознавания</h3>
+                    <div id="label-container" class="predictions-list">
+                        <div class="prediction-placeholder">
+                            <p>Запустите камеру для получения предсказаний</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
